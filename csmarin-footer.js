@@ -81,7 +81,7 @@ class CsmarinFooter extends HTMLElement {
           object-fit: contain !important;
         }
 
-        /* 右側：3つのブランドロゴ */
+        /* 右側：ブランドロゴエリア */
         .csmarin-brands-area {
           display: flex !important;
           align-items: center !important;
@@ -89,43 +89,7 @@ class CsmarinFooter extends HTMLElement {
           flex-shrink: 0 !important;
         }
 
-        /* 区切り線（ | ） */
-        .csmarin-divider {
-          width: 1px !important;
-          height: 18px !important;
-          background-color: #d8d8d8 !important;
-          flex-shrink: 0 !important;
-        }
-
-        /* 1. CSM三文字ロゴ */
-        .csmarin-sanmoji-logo {
-          display: flex !important;
-          align-items: center !important;
-        }
-
-        .csmarin-sanmoji-logo img {
-          display: block !important;
-          width: auto !important;
-          height: 22px !important;
-          max-width: 130px !important;
-          object-fit: contain !important;
-        }
-
-        /* 2. CSM-Hubロゴ（大きめ調整） */
-        .csmarin-hub-logo {
-          display: flex !important;
-          align-items: center !important;
-        }
-
-        .csmarin-hub-logo img {
-          display: block !important;
-          width: auto !important;
-          height: 50px !important;
-          max-width: 200px !important;
-          object-fit: contain !important;
-        }
-
-        /* 3. CREATIVESTUDIO眞凛ロゴ（csmarin.comへのリンク） */
+        /* リンク共通スタイル */
         .csmarin-brand-link {
           display: flex !important;
           align-items: center !important;
@@ -138,7 +102,8 @@ class CsmarinFooter extends HTMLElement {
           transform: translateY(-1px) !important;
         }
 
-        .csmarin-brand-link img {
+        /* CREATIVESTUDIO眞凛ロゴ */
+        .csmarin-marin-logo img {
           display: block !important;
           width: auto !important;
           height: 26px !important;
@@ -179,15 +144,7 @@ class CsmarinFooter extends HTMLElement {
             gap: 10px !important;
           }
 
-          .csmarin-sanmoji-logo img {
-            height: 19px !important;
-          }
-
-          .csmarin-hub-logo img {
-            height: 28px !important;
-          }
-
-          .csmarin-brand-link img {
+          .csmarin-marin-logo img {
             height: 22px !important;
           }
         }
@@ -211,32 +168,15 @@ class CsmarinFooter extends HTMLElement {
               class="csmarin-group-logo">
           </div>
 
-          <!-- 右：CSM三文字 ｜ CSM-Hub ｜ CREATIVESTUDIO眞凛 -->
+          <!-- 右：CREATIVESTUDIO眞凛 -->
           <div class="csmarin-brands-area">
-
-            <!-- CSM三文字ロゴ -->
-            <div class="csmarin-sanmoji-logo" title="CSM三文字">
-              <img
-                src="https://res.cloudinary.com/oq5ci33v/image/upload/v1797767189/CSM%E4%B8%89%E6%96%87%E5%AD%97.png"
-                alt="CSM三文字">
-            </div>
-
-            <span class="csmarin-divider" aria-hidden="true"></span>
-
-            <!-- CSM-Hubロゴ（将来リンク化する場合は <a> に変更） -->
-            <div class="csmarin-hub-logo" title="CSM-Hub">
-              <img
-                src="https://res.cloudinary.com/oq5ci33v/image/upload/v1792673835/CSM-Hub%E3%83%AD%E3%82%B3%E3%82%99.png"
-                alt="CSM-Hub">
-            </div>
-
-            <span class="csmarin-divider" aria-hidden="true"></span>
 
             <!-- CREATIVESTUDIO眞凛（csmarin.comへリンク） -->
             <a href="https://csmarin.com"
-               class="csmarin-brand-link"
+               class="csmarin-brand-link csmarin-marin-logo"
                target="_blank"
-               rel="noopener noreferrer">
+               rel="noopener noreferrer"
+               title="CREATIVESTUDIO眞凛">
               <img
                 src="https://res.cloudinary.com/oq5ci33v/image/upload/v1789803772/CS%E7%9C%9E%E5%87%9B%E6%96%B0%E3%83%AD%E3%82%B3%E3%82%99%E5%92%8C%E6%96%87%E9%9D%92%E8%B5%A4%E9%80%8F%E9%81%8E.png"
                 alt="CREATIVESTUDIO眞凛">
